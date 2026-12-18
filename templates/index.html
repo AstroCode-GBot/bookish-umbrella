@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d"><meta name="description" content="Astri TT Downloader — save TikTok videos and audio from a link.">
+  <title>Astri TT Downloader — Save the moment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18.4 3v16.1a5.1 5.1 0 1 1-4.1-5V9.8a9.2 9.2 0 1 0 9.2 9.2V11c1.8 1.4 3.9 2.2 6.2 2.3V8.8c-5.5-.4-8.7-2.6-9.6-5.8z" fill="currentColor"/></svg></span><span>Astri<span class="brand-light">.</span></span></a>
+    <nav><a href="#how">How it works</a><a href="#features">Features</a></nav>
+    <a class="top-cta" href="#downloader">Start downloading <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR QUICK TIKTOK SAVER</div>
+        <h1>Keep the videos.<br><span>Skip the watermark.</span></h1>
+        <p class="hero-sub">Save the moments you love. Paste a TikTok link and get your video in just a few clicks.</p>
+        <div class="trust-row"><span><i>✓</i> No account needed</span><span><i>✓</i> Fast processing</span><span><i>✓</i> Mobile friendly</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="phone-card"><div class="phone-top"><span></span><span></span><span></span></div><div class="phone-screen"><div class="play-ring">▶</div><div class="phone-caption">YOUR NEXT<br>FAVORITE VIDEO</div><div class="phone-bars"><b></b><b></b><b></b></div></div></div>
+        <div class="float-chip chip-top"><span class="chip-icon">✦</span> Clean & simple</div><div class="float-chip chip-bottom"><span class="chip-check">✓</span> Ready to save</div>
+      </div>
+    </section>
+
+    <section class="download-section wrap" id="downloader">
+      <div class="download-card">
+        <div class="card-heading"><div><div class="eyebrow">ASTRI DOWNLOAD TOOL</div><h2>Drop your TikTok link</h2><p>Paste a video URL below to get started.</p></div><div class="card-spark">✳</div></div>
+        <form id="downloadForm">
+          <label class="url-box"><span class="link-icon">↗</span><input id="videoUrl" type="url" placeholder="https://www.tiktok.com/@user/video/..." autocomplete="url" required><button type="button" id="pasteBtn" class="paste-btn">Paste</button></label>
+          <div class="options-row"><div class="mode-switch" role="group" aria-label="Download format"><button type="button" class="mode active" data-mode="video"><span>▣</span> Video</button><button type="button" class="mode" data-mode="audio"><span>♫</span> Audio</button></div><button class="download-btn" type="submit"><span>Get download</span><b>↓</b></button></div>
+        </form>
+        <div id="status" class="status" aria-live="polite"></div>
+        <div id="preview" class="preview hidden"><img id="previewImage" alt="Video thumbnail"><div class="preview-info"><strong id="previewTitle"></strong><span id="previewCreator"></span></div><span class="preview-ready">LINK FOUND</span></div>
+        <div class="card-foot"><span><span class="lock">⌑</span> Your links are processed securely</span><span>Free to use</span></div>
+      </div>
+      <div class="below-note"><span class="note-star">✦</span> Please respect creators. Download and reuse content only when you have permission.</div>
+    </section>
+
+    <section class="features wrap" id="features"><div class="section-kicker">MADE FOR THE WAY YOU SCROLL</div><h2>Everything you need.<br><span>Nothing you don't.</span></h2>
+      <div class="feature-grid"><article class="feature"><div class="feature-icon pink">◈</div><h3>Clean video saves</h3><p>Get the best available video stream, with watermark-free results when the source provides them.</p></article><article class="feature"><div class="feature-icon violet">♫</div><h3>Audio mode</h3><p>Save the audio stream separately for listening wherever you like.</p></article><article class="feature"><div class="feature-icon mint">↯</div><h3>Quick & easy</h3><p>No sign-up or complicated steps. Just paste a link and download.</p></article></div>
+    </section>
+
+    <section class="how wrap" id="how"><div class="section-kicker">THREE SIMPLE STEPS</div><h2>From link to saved.</h2><div class="steps"><div><span>01</span><h3>Copy the link</h3><p>Open TikTok and copy the link of the video you want.</p></div><div><span>02</span><h3>Paste it here</h3><p>Choose video or audio, then press Get download.</p></div><div><span>03</span><h3>Save your file</h3><p>When processing is complete, your download starts.</p></div></div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="/"><span class="brand-mark small">✳</span><span>Astri<span class="brand-light">.</span></span></a><span>© 2026 Astri TT Downloader</span><span>Made for your favorites.</span></footer>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
